@@ -1,3 +1,5 @@
+出于个人原因，建议移步至 [Here](https://github.com/dawangnailong/opencode-bridge)
+
 # OpenCode Bridge
 
 一个本地运行的浏览器扩展（Chrome / Safari，Manifest V3），为静态网页 /
